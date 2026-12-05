@@ -1,15 +1,31 @@
 {
   "name": "@manuelstolze/prettier-config",
-  "version": "1.0.1",
-  "description": "Centralized prettier config for my projects",
+  "version": "2.0.0",
+  "description": "Shared Prettier config: printWidth 120, Prettier defaults for everything else",
   "main": "config/index.json",
+  "exports": {
+    ".": "./config/index.json"
+  },
+  "files": [
+    "config"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "keywords": [
     "prettier",
-    "frontend"
+    "prettier-config"
   ],
   "author": "Manuel Stolze",
-  "license": "ISC"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manuelstolze/prettier-config.git"
+  },
+  "peerDependencies": {
+    "prettier": "^3"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
 }
